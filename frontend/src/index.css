@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  min-height: 100vh;
+}
+
+body {
+  background:
+    radial-gradient(circle at 15% 0%, rgba(108, 99, 255, 0.18), transparent 45%),
+    radial-gradient(circle at 85% 100%, rgba(139, 92, 246, 0.14), transparent 45%),
+    #0d0f14;
+  background-attachment: fixed;
+  font-family: 'Inter', system-ui, sans-serif;
+  color: #e8ecf4;
+}
+
+/* Glassmorphism card surface */
+.glass {
+  background: linear-gradient(
+    180deg,
+    rgba(30, 36, 53, 0.85) 0%,
+    rgba(22, 25, 35, 0.85) 100%
+  );
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(42, 51, 71, 0.7);
+  box-shadow: 0 12px 40px -16px rgba(0, 0, 0, 0.6);
+}
+
+/* abcjs sheet music styling — match dark theme */
+.abcjs-container svg {
+  background: transparent;
+}
+.abcjs-container svg .abcjs-staff,
+.abcjs-container svg .abcjs-bar,
+.abcjs-container svg .abcjs-stem,
+.abcjs-container svg .abcjs-clef,
+.abcjs-container svg .abcjs-key-signature,
+.abcjs-container svg .abcjs-time-signature,
+.abcjs-container svg .abcjs-note,
+.abcjs-container svg .abcjs-rest,
+.abcjs-container svg .abcjs-tempo,
+.abcjs-container svg text,
+.abcjs-container svg path {
+  fill: #e8ecf4;
+  stroke: #e8ecf4;
+}
+.abcjs-container svg .abcjs-staff {
+  stroke-width: 1.1;
+}
+
+/* Custom scrollbar for the dark theme */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #0d0f14;
+}
+::-webkit-scrollbar-thumb {
+  background: #2a3347;
+  border-radius: 6px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3b465f;
+}

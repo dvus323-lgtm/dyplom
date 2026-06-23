@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.env.local
+
+audio/
+soundfonts/*.sf2
+*.db
+*.sqlite
+*.sqlite3
+
+node_modules/
+dist/
+.DS_Store
+
+# Локальні файли проєкту (не для GitHub)
+CLAUDE.md
+PROJECT_DESCRIPTION.md
